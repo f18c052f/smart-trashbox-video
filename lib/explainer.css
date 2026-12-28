@@ -41,6 +41,20 @@ body {
   white-space: nowrap;
 }
 
+/* 図の中に添える数値のラベル。top は文字の縦の中央 */
+.label {
+  position: absolute;
+  margin: 0;
+  color: var(--ink);
+  font-family: "IBM Plex Sans JP";
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 1.4;
+  text-align: left;
+  white-space: nowrap;
+  transform: translateY(-50%);
+}
+
 /* 横 */
 [data-width="1920"] > .caption {
   left: 120px;
