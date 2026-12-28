@@ -1,4 +1,4 @@
-/* 解説動画に共通の色・書体・文字の位置。3D の色も cad-stage.js がここから読む。 */
+/* 解説動画に共通の色・書体・文字の位置。3D の色も cad-look.js がここから読む。 */
 @font-face {
   font-family: "IBM Plex Sans JP";
   font-weight: 500;
@@ -13,7 +13,6 @@
   --part: #8c8c8c;
   --part-light: #b8b8b8;
   --part-mark: #1f1f1f;
-  --part-cover-opacity: 0.3; /* 主役を隠す部品を透かすとき */
 }
 
 html,

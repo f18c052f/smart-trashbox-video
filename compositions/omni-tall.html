@@ -7,6 +7,7 @@
     <script src="lib/gsap/gsap.min.js"></script>
     <script src="lib/three/three.bundle.min.js"></script>
     <script src="lib/robot-dims.js"></script>
+    <script src="lib/cad-look.js"></script>
     <script src="lib/drive-base.js"></script>
     <script src="lib/cad-stage.js"></script>
     <script src="lib/omni-shot.js"></script>
@@ -33,6 +34,7 @@
           root: document.getElementById("omni-tall"),
           canvas: document.getElementById("omni-tall-canvas"),
           area: { left: 0.05, right: 0.95, top: 0.15, bottom: 0.54 },
+          backTurns: 1, // a shorter way than in landscape, so the robot stays large in the narrow frame
         });
         window.__timelines["omni-tall"] = timeline;
       })();
