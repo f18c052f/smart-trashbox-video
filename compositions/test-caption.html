@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- 確認用: 実写の上での字幕の見え方。本番の動画では使わない -->
+<html
+  lang="ja"
+  data-composition-variables='[{"id":"caption","type":"boolean","label":"字幕","default":true}]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="lib/explainer.css" />
+    <link rel="stylesheet" href="lib/caption.css" />
+    <style>
+      #test-photo {
+        object-fit: cover;
+      }
+    </style>
+    <script src="lib/caption.js"></script>
+  </head>
+  <body>
+    <div
+      id="test-caption"
+      data-composition-id="test-caption"
+      data-start="0"
+      data-duration="1"
+      data-fps="30"
+      data-width="1920"
+      data-height="1080"
+      data-no-timeline
+    >
+      <img id="test-photo" class="stage" src="assets/footage/test.jpg" alt="" />
+      <div id="test-caption-text" class="caption caption-light clip" data-start="0" data-duration="1">
+        <p class="caption-ja">3輪で、どの向きにも走る</p>
+        <p class="caption-en" lang="en">Three wheels, any direction</p>
+      </div>
+    </div>
+    <script>
+      applyCaption(document.getElementById("test-caption"));
+    </script>
+  </body>
+</html>

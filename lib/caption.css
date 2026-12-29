@@ -1,0 +1,59 @@
+/* 字幕（画面下の日本語と英語の2段）の書体・大きさ・位置・色。先に explainer.css を読む。有無の切り替えは caption.js
+   caption-dark は解説動画用、caption-light は実写用。どちらかを必ず付ける */
+.caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  box-sizing: border-box;
+  font-family: "IBM Plex Sans JP";
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+}
+.caption p {
+  margin: 0;
+}
+
+/* 横 */
+[data-width="1920"] > .caption {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  height: 420px;
+  padding: 0 0 88px 120px;
+  line-height: 1;
+}
+[data-width="1920"] > .caption > .caption-ja {
+  font-size: 56px;
+}
+[data-width="1920"] > .caption > .caption-en {
+  font-size: 30px;
+}
+
+/* 縦（日本語だけ）: 下端と右端は、ショートの説明文と操作ボタンに重なるので空ける */
+[data-width="1080"] > .caption {
+  padding: 0 0 680px 72px;
+  font-size: 76px;
+  line-height: 1.4;
+}
+
+/* 解説動画用 */
+.caption-dark {
+  color: var(--ink);
+}
+.caption-dark > .caption-en {
+  color: #6b6b6b;
+}
+
+/* 実写用: 文字の後ろの、画面の下420pxを暗くする */
+.caption-light {
+  color: #fff;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.45), 0 2px 12px rgba(0, 0, 0, 0.45);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.32) 45%, rgba(0, 0, 0, 0));
+}
+
+.no-caption > .caption {
+  display: none;
+}

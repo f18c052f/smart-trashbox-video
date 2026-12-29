@@ -1,4 +1,4 @@
-/* 解説動画に共通の色・書体・文字の位置。3D の色も cad-look.js がここから読む。 */
+/* 解説動画に共通の色・書体と、図の中のラベル。字幕は caption.css。3D の色も cad-look.js がここから読む。 */
 @font-face {
   font-family: "IBM Plex Sans JP";
   font-weight: 500;
@@ -30,17 +30,6 @@ body {
   display: block;
 }
 
-.caption {
-  position: absolute;
-  margin: 0;
-  color: var(--ink);
-  font-family: "IBM Plex Sans JP";
-  font-weight: 500;
-  line-height: 1.4;
-  text-align: left;
-  white-space: nowrap;
-}
-
 /* 図の中に添える数値のラベル。top は文字の縦の中央 */
 .label {
   position: absolute;
@@ -53,21 +42,4 @@ body {
   text-align: left;
   white-space: nowrap;
   transform: translateY(-50%);
-}
-
-/* 横 */
-[data-width="1920"] > .caption {
-  left: 120px;
-  bottom: 96px;
-  font-size: 68px;
-}
-
-/* 縦: 下端と右端は、ショートの説明文と操作ボタンに重なるので空ける */
-[data-width="1080"] > .caption {
-  left: 72px;
-  bottom: 680px;
-  font-size: 76px;
-}
-[data-width="1920"] > .caption br {
-  display: none;
 }
