@@ -7,7 +7,8 @@
 >
 > - 環境手順の2と3は、リポジトリを新しく作ったときの記録である。clone したあとは要らない。
 > - 手順5は要らない。印刷部品の STL は、公開している smart-trashbox-tribute の `hardware/cad/stl/` から写し、`assets/cad/` に入れてある。
-> - 手順6の「作ってください」の依頼文は、そのまま貼らない。`compositions/omni.html` と `omni-tall.html` はもうあるので、上書きされるおそれがある。
+> - 手順6の「作ってください」の依頼文は、そのまま貼らない。omni の横と縦はもうあり、作り直しになる。
+> - 動画は、動画ごとのフォルダに分けた。本文の `compositions/<題材>.html` は `compositions/<題材>/<題材>.html`、`renders/<題材>.mp4` は `renders/<題材>/<題材>.mp4` と読み替える（[compositions/README.md](../compositions/README.md)）。
 > - バージョンが固定されているのは `package.json` の `npm run` だけである。`npx hyperframes` は `npx hyperframes@0.10.79` と書くと、同じ版で動く。
 > - 解説動画の決まりは、下の依頼文より [SKILL.md](../.claude/skills/trashbox-explainer/SKILL.md) のほうが新しい。強調色も #E4572E に決まっている。
 

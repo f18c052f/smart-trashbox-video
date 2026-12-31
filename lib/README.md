@@ -1,6 +1,6 @@
 # lib
 
-横・縦どちらのコンポジションからも使う共通ファイル。
+複数の動画で使う共通ファイル。1本の動画だけで使う物は `compositions/<動画名>/` に置く（[compositions/README.md](../compositions/README.md)）。
 
 | ファイル | 内容 |
 | --- | --- |
@@ -11,17 +11,12 @@
 | `cad-stage.js` | 3D の舞台。`cad-look.js` のカメラ、光、影で機体を映す。動く範囲の全体が `area` に収まるように、カメラの距離を決める |
 | `robot-dims.js` | 機体の寸法。`smart-trashbox-tribute/hardware/cad/params.py` の値の写し |
 | `drive-base.js` | 3輪の機体の形。描き方は `cad-look.js` を使う。走った距離から各輪の回転を計算する |
-| `omni-shot.js` | omni のショット。時間と動きはここにあり、横（`omni.html`）と縦（`omni-tall.html`）は `area`（機体を収める範囲）と `backTurns`（奥の輪が回る数。移動距離が決まる）だけを変える |
 | `chassis.js` | ゴミ箱全体を、上下に離せる5つの層（車輪とモータ、中央板、基板と電池、ゴミ箱の板と柱、ゴミ箱）で組み立てる。印刷した部品は `assets/cad/` の STL（tribute の `hardware/cad/stl/` の写し）、買った物は寸法から作った簡単な形。電池の場所は図面が無く、持ち主に確かめた |
-| `explode-shot.js` | explode（`explode.html`）のショット。層を上から順に離し、逆の順で戻す。この動画だけ、カメラを20度まで下げ、板を面で描く。離したゴミ箱の上側は、画面の外に出す |
-| `throw-shot.js` | time（`time.html`）のショット。真横から見た缶の軌道を、投げ方の値から計算して2Dの線（SVG）で描く。縦横は同じ縮尺。`area`（図を収める範囲）とラベルの位置は、コンポジションから渡す |
 | `three/three.bundle.min.js` | three 0.188.0（MIT）に `STLLoader` と `toCreasedNormals` を加え、esbuild で1ファイルにまとめた UMD 版。`window.THREE` で使う |
 | `gsap/` | gsap 3.15.0 |
 
 字幕のある動画では、`explainer.css` の次に `caption.css` を `<link>` で、`caption.js` を `<script>` で読む。`<html>` の `data-composition-variables` に `caption`（boolean、初期値 true）を書き、`applyCaption(ルート要素)` を1回呼ぶ。字幕なしは、`render` に `--variables-file no-caption.json` を付けて書き出す。
 
-3D の動画では、`explainer.css` を `<link>` で読んだあと、`gsap.min.js`、`three.bundle.min.js`、`robot-dims.js`、`cad-look.js`、`drive-base.js`、`cad-stage.js`、`omni-shot.js` の順に `<script src="lib/...">` で読む。`explode` は `drive-base.js` の次に `chassis.js` を足し、最後を `explode-shot.js` にする。2D の `time` は `gsap.min.js` と `throw-shot.js` を読む。パスは `compositions/` の中からでもプロジェクトのルート基準で書く。
+3D の動画では、`explainer.css` を `<link>` で読んだあと、`gsap.min.js`、`three.bundle.min.js`、`robot-dims.js`、`cad-look.js`、`drive-base.js`、`cad-stage.js` の順に `<script src="lib/...">` で読み、最後にその動画のショットを読む。ゴミ箱全体を映すときは、`drive-base.js` の次に `chassis.js` を足す。2D の動画は `gsap.min.js` とショットだけを読む。
 
 画面サイズと長さは、コンポジションのルート要素の `data-width`、`data-height`、`data-duration` から読む。
-
-`snapshot` と `check` は、`compositions/` の HTML を直接渡すと `lib/` と `assets/` を読めない（静止画が真っ白になる）。プロジェクトを別のフォルダに写し、見たい HTML を `index.html` の名前で置いて、そのフォルダを渡す。`render -c` はそのまま使える。
