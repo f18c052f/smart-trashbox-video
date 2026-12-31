@@ -1,0 +1,2 @@
+横に押すと、小さなローラーが転がる
+Pushed sideways, only the small rollers turn

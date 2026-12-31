@@ -1,0 +1,2 @@
+向きを変えずに、どの方向へも走る
+It goes any way without turning its body
