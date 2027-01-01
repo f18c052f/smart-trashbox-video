@@ -4,6 +4,12 @@ This folder is a [HyperFrames](https://hyperframes.heygen.com) video: HTML, CSS 
 animations (GSAP by default) that the `hyperframes` CLI previews in the browser and renders to
 MP4.
 
+## この動画シリーズの方針
+
+- **敬意とユーモアを優先する。** 元動画「勝手に入るゴミ箱作った　Smart Trashbox」（倉田稔氏）の tribute である。流れにならうのはよいが、題名、字幕の文、画をそのまままねない。笑いを入れるのは Making で、解説動画は仕組みだけを見せる。苦労話や失敗の説明を主題にしない。
+- **急に物を出さない。** 小道具、人、出来事、用語を出すときは、初めて見る人にも、それが何で、なぜ今出てくるのかが分かるようにする。
+- **推測で決めない。** 機体の動作、仕様、起きたことが分からなければ、持ち主に聞くか、`smart-trashbox-trial` と `smart-trashbox-tribute` の記録で確かめる。持ち主が決めていないことを、決まったこととして書かない。
+
 ## Skills — read these first
 
 **Invoke the relevant skill before writing or modifying compositions.** Skills encode framework-specific patterns (e.g., `window.__timelines` registration, `data-*` attribute semantics, shader-compatible CSS rules) that generic web docs don't cover, so compositions written without them break.
