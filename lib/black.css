@@ -1,0 +1,21 @@
+/* Making の黒い画面。白い文を中央に1つだけ置く。先に explainer.css を読む */
+html,
+body {
+  background: #000;
+}
+.black-line {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: "IBM Plex Sans JP";
+  font-weight: 500;
+  font-size: 56px;
+  line-height: 1.6;
+  text-align: center;
+  white-space: nowrap;
+}

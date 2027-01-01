@@ -7,6 +7,7 @@
 | `explainer.css` | 解説動画に共通の色、書体（IBM Plex Sans JP Medium）、図の中の数値のラベル（`label`）。3D の色もここから読む |
 | `caption.css` | 字幕の書体、大きさ、位置、色。画面下の `caption` の中に、日本語 `caption-ja` と英語 `caption-en` の2段を置く。`caption` には、解説動画なら `caption-dark`、実写なら `caption-light`（白い文字に影を付け、画面の下420pxを暗くする）も付ける。縦の字幕は日本語だけで、`caption-dark` だけに対応している |
 | `caption.js` | 変数 `caption` が false のとき、字幕（日本語、英語、暗くする処理）を全部消す。`label` は残る |
+| `black.css` | Making の黒い画面。白い文を中央に1つ置く `black-line` |
 | `cad-look.js` | 3D の見せ方の共通設定。カメラの角度（正面側の斜め上）、光、影の濃さ、部品の描き方を決める。主役は `solid`（影あり）、主役を隠す部品は `pale`（薄く、影なし）、大きな板は `outline`（輪郭線だけ）、目印は `mark`、強調色で丸ごと見せる部品は `accent`（影なし）で描く。進む向きや速さの矢印は `arrow`、床の薄い線は `floorLines` で描く。見せ方を変えるときは、このファイルだけを直す |
 | `cad-stage.js` | 3D の舞台。`cad-look.js` のカメラ、光、影で機体を映す。動く範囲の全体が `area` に収まるように、カメラの距離を決める。`closeUp` を使うと、カメラを動かさずに一部へ寄れる |
 | `motion.js` | 加速、等速、減速の動き（`glide`）と、それをつないだ道のり（`legs`）。機体や車輪を走らせる動画で使う |

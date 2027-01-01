@@ -447,4 +447,4 @@ description: Smart Trashbox の Making 動画で、カメラの素材を取り�
 4. 機体を10カット撮り、30秒の Making で AI の実写編集を試す。
 5. 2本目の解説動画を、機体が主役でない題材で作り、並べて統一感を確かめる（「時間との勝負」でテスト済み）。
 
-公開するときは、元作品「Smart Trashbox」（倉田稔氏）の tribute であることを概要欄に書く。
+公開するときは、元作品「Smart Trashbox」の tribute であることを概要欄に書く。

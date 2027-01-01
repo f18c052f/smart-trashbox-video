@@ -1,0 +1,55 @@
+<!doctype html>
+<!-- Making 動画の2「作った理由」。文は docs/making-plot.md -->
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="lib/explainer.css" />
+    <link rel="stylesheet" href="lib/caption.css" />
+    <link rel="stylesheet" href="lib/black.css" />
+    <style>
+      /* ニコニコ動画のページの左側を切り出した画像。ページの地の色を画面全体に広げる */
+      .page {
+        position: absolute;
+        inset: 0;
+        background: #f2f2f2;
+      }
+      .page img {
+        position: absolute;
+        top: 20px;
+        left: 50%;
+        height: 830px;
+        transform: translateX(-50%);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="making-why"
+      data-composition-id="making-why"
+      data-start="0"
+      data-duration="31.5"
+      data-fps="30"
+      data-width="1920"
+      data-height="1080"
+      data-no-timeline
+    >
+      <p id="made" class="black-line clip" data-start="0.5" data-duration="3.1">投げたゴミを取りに来るゴミ箱を作りました。</p>
+
+      <div id="page-1" class="page clip" data-start="3.9" data-duration="6.8"><img src="assets/footage/nico-page.png" alt="" /></div>
+      <div id="origin" class="caption caption-dark clip" data-start="3.9" data-duration="3.3"><p class="caption-ja">元ネタは「勝手に入るゴミ箱作った」という動画です。</p></div>
+      <div id="alone" class="caption caption-dark clip" data-start="7.2" data-duration="3.5"><p class="caption-ja">しかも、車体も回路もプログラムも一人で作ったっぽい…？</p></div>
+
+      <p id="life" class="black-line clip" data-start="10.9" data-duration="5.5">これに憧れて大学では工学系の学科を選択したくらい、<br />（良い意味で）人生を狂わされた動画です。</p>
+      <p id="study" class="black-line clip" data-start="16.6" data-duration="3.3">でも、いざ勉強してみると<br />「自分には無理だ…」となり</p>
+
+      <p id="years" class="black-line clip" data-start="20.9" data-duration="2.2">そのまま忘れて月日が流れ…</p>
+
+      <div id="page-2" class="page clip" data-start="23.7" data-duration="3.1"><img src="assets/footage/nico-page.png" alt="" /></div>
+      <div id="recall" class="caption caption-dark clip" data-start="23.7" data-duration="3.1"><p class="caption-ja">近年のAIの台頭で、ふとあの動画を思い出し…</p></div>
+
+      <p id="maybe" class="black-line clip" data-start="27.1" data-duration="1.6">今ならいけるのでは？</p>
+      <p id="start" class="black-line clip" data-start="29" data-duration="2.3">というわけで、さっそく製作開始です。</p>
+    </div>
+  </body>
+</html>
