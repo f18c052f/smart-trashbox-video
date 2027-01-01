@@ -2,6 +2,25 @@
 
 > 2027-01-01 に持ち主が構成を決めた。進め方は [trashbox-making](../.claude/skills/trashbox-making/SKILL.md) にある。
 
+## 今の状況（2027-01-01）
+
+| パート | 状態 |
+|---|---|
+| 1. 導入 | 実写待ち |
+| 2. 作った理由 | できた（[making-why](../compositions/making-why/making-why.html)、31.5秒）。字幕と間合いは持ち主が確認済み |
+| 3. 製作 | 実写待ち。解説動画3本は書き出し済み |
+| 4. いろいろ投げる | 実写待ち |
+| 5. 締め | 黒い画面の2行はできた（[making-end](../compositions/making-end/making-end.html)、11秒）。その前に入る実写待ち |
+
+次にすること:
+
+1. 持ち主が、実写と、何も入力していない Claude の画面のスクリーンショットを `assets/footage/raw/` に置く
+2. Claude が [trashbox-footage](../.claude/skills/trashbox-footage/SKILL.md) の「素材選び」の順で全部を見て、下の構成の行ごとに候補を番号付きで並べる。「要確認」と「たぶんあり」の素材があるかも確かめる
+3. 持ち主が選んだカットで、字幕と解説動画を入れて1本につなぎ、流れと長さを見る。つなぎ方は単純なカットの切り替えだけにする
+4. 色合わせ、音、BGM
+
+Git に入らない物: 2で使う `assets/footage/nico-page.png`（元動画のページの画像）と `renders/`。別の PC で作業するときは手でコピーする。
+
 ## 持ち主が決めたこと
 
 - 題名は「【作ってみた】あのゴミ箱を追いかけて」
