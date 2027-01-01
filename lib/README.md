@@ -13,6 +13,8 @@
 | `robot-dims.js` | 機体の寸法。`smart-trashbox-tribute/hardware/cad/params.py` の値の写し |
 | `drive-base.js` | 3輪の機体の形。描き方は `cad-look.js` を使う。走った距離から各輪の回転を計算する。`follow` を使うと、どの方向へも走れて、床に付いたローラーも回る。車輪1個だけの `buildOmniWheel` もある |
 | `chassis.js` | ゴミ箱全体を、上下に離せる5つの層（車輪とモータ、中央板、基板と電池、ゴミ箱の板と柱、ゴミ箱）で組み立てる。印刷した部品は `assets/cad/` の STL（tribute の `hardware/cad/stl/` の写し）、買った物は寸法から作った簡単な形。電池の場所は図面が無く、持ち主に確かめた |
+| `throw.js` | 缶を投げる動き。缶の軌道は、記録での中央値（高さ、速さ、時間）から計算する。腕の振りは想定 |
+| `depth-room.js` | 部屋と人の深度画像を、実物と同じカメラの置き方で描く。背景との差が0.25m以上の画素を選ぶ計算も、画素ごとに行う。`find-blobs` と `find-falling` で使う |
 | `three/three.bundle.min.js` | three 0.188.0（MIT）に `STLLoader` と `toCreasedNormals` を加え、esbuild で1ファイルにまとめた UMD 版。`window.THREE` で使う |
 | `gsap/` | gsap 3.15.0 |
 

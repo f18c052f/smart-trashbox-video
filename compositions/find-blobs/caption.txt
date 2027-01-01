@@ -1,0 +1,2 @@
+前より近くなった所の、小さな塊を探す
+Look for small blobs that came nearer

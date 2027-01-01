@@ -1,0 +1,2 @@
+近い物ほど、左右の画像で大きくずれる
+The nearer it is, the more the two views differ

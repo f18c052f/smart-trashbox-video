@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="lib/explainer.css" />
+    <script src="lib/gsap/gsap.min.js"></script>
+    <script src="lib/motion.js"></script>
+    <script src="compositions/predict/throw-data.js"></script>
+    <script src="compositions/predict/predict-shot.js"></script>
+  </head>
+  <body>
+    <div
+      id="predict"
+      data-composition-id="predict"
+      data-start="0"
+      data-duration="12"
+      data-fps="30"
+      data-width="1920"
+      data-height="1080"
+    >
+      <svg id="predict-drawing" class="stage"></svg>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["predict"] = (async () => {
+        const { timeline } = await buildPredictShot({
+          root: document.getElementById("predict"),
+          svg: document.getElementById("predict-drawing"),
+          area: { left: 0.16, right: 0.84, top: 0.05, bottom: 0.93 },
+        });
+        window.__timelines["predict"] = timeline;
+      })();
+    </script>
+  </body>
+</html>

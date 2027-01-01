@@ -1,0 +1,2 @@
+点が増えるほど、落ちる所が絞られる
+Each new point narrows down the landing spot
